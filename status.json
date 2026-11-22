@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "started_at": "2026-11-15T17:00:08.441879+00:00",
-  "finished_at": "2026-11-15T17:02:02.226161+00:00",
+  "started_at": "2026-11-22T17:00:07.893520+00:00",
+  "finished_at": "2026-11-22T17:01:57.487917+00:00",
   "new_rows_loaded": 0,
   "source_data_version": 2026110201,
   "tests_passed": 23,
