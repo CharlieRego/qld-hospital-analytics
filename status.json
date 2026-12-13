@@ -1,9 +1,9 @@
 {
   "status": "success",
-  "started_at": "2026-12-06T17:00:07.987304+00:00",
-  "finished_at": "2026-12-06T17:02:03.573108+00:00",
-  "new_rows_loaded": 0,
-  "source_data_version": 2026110201,
+  "started_at": "2026-12-13T17:00:08.411728+00:00",
+  "finished_at": "2026-12-13T18:44:03.279772+00:00",
+  "new_rows_loaded": 952617,
+  "source_data_version": 2026120902,
   "tests_passed": 23,
   "tests_warned": 0,
   "tests_failed": 0,
